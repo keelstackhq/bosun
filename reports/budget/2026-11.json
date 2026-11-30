@@ -3584,6 +3584,17 @@
       "title": "feat: quorum approval policy (D-022)",
       "tokens": null,
       "usd": null
+    },
+    {
+      "issue": null,
+      "merged_at": null,
+      "models": null,
+      "outcome": "open",
+      "pr": 707,
+      "sessions": null,
+      "title": "chore: splice update",
+      "tokens": null,
+      "usd": null
     }
   ],
   "totals": {
@@ -3593,7 +3604,7 @@
     "held_with_spend": 76,
     "merged": 286,
     "merged_with_spend": 76,
-    "prs": 312,
+    "prs": 313,
     "prs_with_spend": 76,
     "reverted": 0,
     "top_prs": [
